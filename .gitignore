@@ -1,0 +1,18 @@
+# Ignore virtual environments
+mynew12/
+venv/
+.env/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore large datasets (optional, if you don’t want raw data on GitHub)
+data/raw/
